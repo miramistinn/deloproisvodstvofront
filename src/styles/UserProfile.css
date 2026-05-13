@@ -1,0 +1,120 @@
+/* src/styles/UserProfile.css */
+
+.user-profile-container {
+    padding: 0 20px 20px 20px;
+    background-color: #f7f7f7;
+    min-height: 100vh;
+}
+
+.user-form {
+    width: 60%; /* Сделаем форму пользователя чуть уже */
+    max-width: 800px;
+    margin: 10px auto 30px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+/* Стили для ФИО (делаем его шире) */
+.user-form .form-row .full-width-name {
+    flex: 1 1 100%;
+}
+
+.user-form label {
+    color: #333;
+    font-weight: 500;
+}
+
+.user-form .form-row .form-group-custom {
+    flex: 1; /* Остальные элементы занимают стандартное место */
+    min-width: 150px;
+}
+
+
+
+.user-form h1 {
+    color: #354095;
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.user-form h2 {
+    color: #555;
+    font-size: 1.3em;
+    border-bottom: 1px solid #f0f0f0;
+    padding-bottom: 5px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+.admin-tag {
+    font-size: 0.7em;
+    color: white;
+    background-color: #28a745;
+    padding: 3px 6px;
+    border-radius: 4px;
+    vertical-align: middle;
+    margin-left: 10px;
+}
+
+/* Стили для чекбоксов */
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.checkbox-group .checkbox-label {
+    flex-grow: 1;
+    margin-bottom: 0;
+}
+
+.checkbox-group input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+/* Стиль для заблокированного пользователя */
+.is-blocked-label {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+/* Стили для ролей */
+.roles-group {
+    margin-top: 20px;
+}
+
+.roles-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 10px;
+    border: 1px solid #c9c9c9;
+    border-radius: 5px;
+    background-color: #f3f3f3;
+}
+
+.role-checkbox label {
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.role-checkbox input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+.mt-20 {
+    margin-top: 20px;
+}
+
+/* Медиа-запрос для мобильных устройств */
+@media (max-width: 768px) {
+    .user-form {
+        width: 95%;
+        padding: 20px;
+    }
+}

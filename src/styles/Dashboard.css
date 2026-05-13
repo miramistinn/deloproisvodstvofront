@@ -1,0 +1,129 @@
+/* src/styles/Dashboard.css */
+
+.dashboard-container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+    color: #333;
+}
+
+.dashboard-container h1 {
+    color: #354095;
+    margin-bottom: 30px;
+}
+
+/* --- Стили формы фильтрации --- */
+.filters-form {
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    margin-bottom: 30px;
+}
+
+.filters-form h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: #555;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+}
+
+.filters-row {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+.filter-group {
+    flex: 1; /* Распределяем группы равномерно */
+    min-width: 180px; /* Минимальная ширина для каждого фильтра */
+}
+
+.filter-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+/* Используем form-control-custom из TaskForm.css */
+.filter-group .form-control-custom {
+    padding: 8px 10px;
+    font-size: 14px;
+}
+
+.filter-actions {
+    display: flex;
+    gap: 15px;
+    justify-content: flex-end; /* Кнопки справа */
+    margin-top: 20px;
+}
+
+/* Стиль для второй кнопки (Сброс) */
+.btn-secondary-custom {
+    padding: 10px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #354095;
+    background-color: #f0f0f0;
+    border: 1px solid #354095;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-secondary-custom:hover {
+    background-color: #e0e0e0;
+}
+
+
+/* --- Стили карточек статистики --- */
+
+.stats-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Адаптивная сетка */
+    gap: 20px;
+}
+
+.stat-card {
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    color: white;
+    transition: transform 0.2s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.stat-value {
+    font-size: 2.5em;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.stat-title {
+    font-size: 1em;
+    opacity: 0.8;
+    margin-top: 5px;
+}
+
+/* Цвета для разных типов карточек */
+.stat-card-total { background-color: #354095; } /* Основной синий */
+.stat-card-new { background-color: #f47b2c; }    /* Оранжевый */
+.stat-card-process { background-color: #007bff; } /* Голубой */
+.stat-card-completed { background-color: #28a745; } /* Зеленый */
+.stat-card-time { background-color: #6c757d; }    /* Серый */
+
+/* Медиа-запрос для мобильных устройств */
+@media (max-width: 768px) {
+    .filters-row {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .filters-form {
+        padding: 15px;
+    }
+}

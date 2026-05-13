@@ -1,0 +1,34 @@
+/* src/styles/CompanyStructure.css */
+
+/* Стиль для кнопки с иконкой карандаша */
+.edit-icon-btn {
+    /* Чтобы иконка карандаша была видна */
+    background-image: url('/src/image.png'); 
+    background-size: 80%;
+    background-repeat: no-repeat;
+    background-position: center;
+    
+    /* Стилизация кнопки */
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+    border: 1px solid #354095;
+    border-radius: 5px;
+    
+    /* Фон кнопки должен соответствовать фону таблицы */
+    background-color: #ffffff; 
+    
+    /* Для того чтобы текст внутри кнопки (если он есть) был белым */
+    color: rgb(238, 238, 238); 
+}
+
+.edit-icon-btn:hover {
+    background-color: #354095; /* Цвет фона при наведении */
+}
+
+/* Также убедимся, что инпуты в этом компоненте наследуют правильный стиль (если они не наследуют его глобально) */
+.form-control {
+    background-color: #f3f3f3;
+    color: white;
+    border: 1px solid #c9c9c9;
+}
